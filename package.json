@@ -1,0 +1,44 @@
+{
+  "name": "boxkeys",
+  "version": "0.1.0",
+  "description": "CLI for BoxKeys API gateway",
+  "type": "module",
+  "bin": {
+    "boxkeys": "./dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "boxkeys",
+    "api",
+    "cli",
+    "api-gateway"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/boxkeys/boxkeys-cli.git"
+  },
+  "homepage": "https://github.com/boxkeys/boxkeys-cli",
+  "bugs": {
+    "url": "https://github.com/boxkeys/boxkeys-cli/issues"
+  },
+  "author": "BoxKeys",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "commander": "^13.1.0",
+    "open": "^10.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.4",
+    "typescript": "^5.7.3"
+  }
+}
